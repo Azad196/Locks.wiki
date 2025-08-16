@@ -38,3 +38,37 @@
 
 
 ## Once SHA_11 user committed/rollbacked then the lock is removed.
+
+
+Now, we will check for "Dead Lock"
+
+We have a new table T1 in Scott user.
+
+For that table all necessary privileges are provided.
+
+SHA_10 is updating some changes on t1, and the row got locked.
+
+<img width="672" height="137" alt="image" src="https://github.com/user-attachments/assets/d8537a57-b5cd-47fa-a943-f8271e971240" />
+
+
+On same table but on different row, SHA_11 is making some changes, which make that row locked.
+
+<img width="765" height="147" alt="image" src="https://github.com/user-attachments/assets/d1c593e3-d0d8-46a5-8382-cfd7d371cc1a" />
+
+
+SHA_10 is now wanted to make changes on the row which was updated by SHA_11(which is not yet committed).
+This is in que.
+
+<img width="672" height="111" alt="image" src="https://github.com/user-attachments/assets/c16e9230-131c-4396-8fdd-bac6314d33c9" />
+
+
+SHA_11 also want to make changes on the row which was updated initially by SHA_10(which is not yet committed)
+This will also be in que.
+
+<img width="743" height="123" alt="image" src="https://github.com/user-attachments/assets/afbe7e37-e135-457f-9ee6-aa47276c4800" />
+
+
+However, when this situatiobn happen, Deadlock will occur with ORA60 error.
+This will be take care by Oracle automatically.
+
+<img width="751" height="230" alt="image" src="https://github.com/user-attachments/assets/7ebf8bca-37c6-4659-a056-d705c6840f53" />
