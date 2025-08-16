@@ -37,4 +37,4 @@ Then SHA_10 user's query automatically got updated.
 It is again in row level lock, by SHA_11.
 
 
-Once SHA_11 user committed/rollbacked the lock is removed.
+Once SHA_11 user committed/rollbacked then the lock is removed.
