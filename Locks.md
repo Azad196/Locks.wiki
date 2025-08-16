@@ -2,7 +2,6 @@ Lets Assume, we having multiple user present in our database.
 
 User 1 : SHA_10
 (Grant access of create session, select, insert, update)
-
 User 2 : SHA_11
 (Grant access of create session, select, insert, update)
 
