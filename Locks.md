@@ -72,3 +72,9 @@ However, when this situatiobn happen, Deadlock will occur with ORA60 error.
 This will be take care by Oracle automatically.
 
 <img width="751" height="230" alt="image" src="https://github.com/user-attachments/assets/7ebf8bca-37c6-4659-a056-d705c6840f53" />
+
+
+We can also able to check this log in Server in location 
+$ cd u01/app/oracle/diag/rdbms/prod/prod/trace
+
+<img width="1907" height="385" alt="image" src="https://github.com/user-attachments/assets/37e082c2-497e-4f9a-85ce-4675447e0cca" />
