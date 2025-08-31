@@ -78,3 +78,9 @@ We can also able to check this log in Server in location
 $ cd u01/app/oracle/diag/rdbms/prod/prod/trace
 
 <img width="1907" height="385" alt="image" src="https://github.com/user-attachments/assets/37e082c2-497e-4f9a-85ce-4675447e0cca" />
+
+
+To identify, which session is creating the lock
+<img width="1422" height="390" alt="image" src="https://github.com/user-attachments/assets/d9fb8a1b-eb03-4e08-82f0-9dc5ab9a0276" />
+
+<img width="1473" height="191" alt="image" src="https://github.com/user-attachments/assets/26755bc6-3ecf-4c51-91bd-1775ec2a1a8e" />
